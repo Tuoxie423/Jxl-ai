@@ -11,7 +11,7 @@
 
 ## 在线体验
 
-- 访问地址：[https://tuoxie.asia/](https://tuoxie.asia/)
+- 访问地址：已下线
 - 配套教程：《新手友好！50 行代码封装 DeepSeek API，快速搭建 AI 对话网页》
 
 > [新手友好！50 行代码封装 DeepSeek API，快速搭建 AI 对话网页-CSDN博客](https://blog.csdn.net/2401_84169006/article/details/162204666?spm=1001.2014.3001.5502)。
